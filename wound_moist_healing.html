@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<!-- Google Analytics: shared internal browsing control -->
+<script src="analytics.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>傷口到底要保持乾燥，還是濕潤？｜集馨診所</title>
+    <meta name="description" content="傷口需要適當的濕潤環境，但不是越濕越好。了解滲液、水分平衡、周圍皮膚與敷料選擇。">
+    <link rel="canonical" href="https://behappyhealthy0411-prog.github.io/BEHEALTH/wound_moist_healing.html">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #FAF8F5;
+            --bg-secondary: #F5F0EA;
+            --bg-block: #EBE5DF;
+            --bg-card: #FFFFFF;
+            --text-primary: #2D2B29;
+            --text-secondary: #8C7D70;
+            --border-color: #E2DCD5;
+            --accent-main: #C6B27A;
+            --accent-dark: #A69260;
+            --accent-light: #F1E8C8;
+            --accent-soft: rgba(241, 232, 200, 0.42);
+            --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            --transition-slow: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            line-height: 1.95;
+            letter-spacing: 0.032em;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; text-decoration: none; transition: var(--transition-slow); }
+
+        .container {
+            width: 100%;
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .navbar {
+            padding: 28px 0;
+            border-bottom: 1px solid var(--bg-block);
+            background-color: transparent;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .logo { display: flex; flex-direction: column; line-height: 1.3; }
+
+        .logo-main {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            letter-spacing: 0.14em;
+        }
+
+        .logo-sub {
+            font-size: 0.68rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+            letter-spacing: 0.16em;
+            margin-top: 2px;
+        }
+
+        .nav-links { display: flex; gap: 28px; align-items: center; }
+
+        .nav-item {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+            position: relative;
+            white-space: nowrap;
+        }
+
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-main);
+            transform-origin: bottom right;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .nav-item:hover { color: var(--text-primary); }
+        .nav-item:hover::after, .nav-item.active::after { transform: scaleX(1); transform-origin: bottom left; }
+        .nav-item.active { color: var(--accent-dark); }
+
+        .article-hero {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 82px 24px 52px;
+            text-align: center;
+        }
+
+        .hero-tag {
+            display: block;
+            font-size: 0.78rem;
+            color: var(--accent-main);
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .hero-category {
+            display: block;
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            letter-spacing: 0.1em;
+            margin-bottom: 24px;
+        }
+
+        .article-title {
+            font-size: 2.05rem;
+            font-weight: 500;
+            line-height: 1.5;
+            color: var(--text-primary);
+            letter-spacing: 0.055em;
+            margin-bottom: 26px;
+        }
+
+        .hero-intro {
+            max-width: 580px;
+            margin: 0 auto;
+            font-size: 0.96rem;
+            color: var(--text-secondary);
+            line-height: 1.95;
+            letter-spacing: 0.025em;
+        }
+
+        .qa-section {
+            padding: 38px 0;
+            background-color: rgba(245, 240, 234, 0.58);
+            border-top: 1px solid rgba(45, 43, 41, 0.08);
+            border-bottom: 1px solid rgba(45, 43, 41, 0.08);
+        }
+
+        .qa-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .qa-header { text-align: center; margin-bottom: 22px; }
+
+        .qa-title {
+            font-size: 0.82rem;
+            letter-spacing: 0.18em;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .qa-divider {
+            width: 36px;
+            height: 1px;
+            background-color: rgba(198, 178, 122, 0.45);
+            margin: 10px auto 0;
+        }
+
+        .qa-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            align-items: stretch;
+        }
+
+        .qa-card {
+            background-color: var(--accent-soft);
+            border: 1px solid var(--accent-light);
+            padding: 22px 20px;
+            min-height: 150px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .qa-num {
+            display: block;
+            font-size: 0.74rem;
+            color: var(--accent-dark);
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            margin-bottom: 8px;
+        }
+
+        .qa-text {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            line-height: 1.65;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            min-height: calc(1.8em * 3);
+        }
+
+        .article-content {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 58px 24px 28px;
+        }
+
+        .article-section { margin-bottom: 46px; }
+
+        .section-heading {
+            font-size: 1.42rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin: 52px 0 22px;
+            letter-spacing: 0.05em;
+            line-height: 1.5;
+            position: relative;
+            padding-bottom: 9px;
+        }
+
+        .section-heading::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 28px;
+            height: 1px;
+            background-color: var(--accent-main);
+        }
+
+        .article-p {
+            font-size: 0.96rem;
+            color: var(--text-secondary);
+            line-height: 1.98;
+            letter-spacing: 0.025em;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .highlight-text { color: var(--text-primary); font-weight: 500; }
+
+        .gentle-card,
+        .observation-item,
+        .summary-card {
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+        }
+
+        .gentle-card {
+            background-color: rgba(241, 232, 200, 0.30);
+            border-color: rgba(198, 178, 122, 0.24);
+            padding: 24px 28px;
+            margin: 24px 0;
+        }
+
+        .gentle-card.cream-style { background-color: var(--bg-secondary); border-color: var(--border-color); }
+
+        .gentle-card ul,
+        .summary-list { list-style: none; }
+
+        .gentle-card li,
+        .summary-list li {
+            position: relative;
+            padding-left: 26px;
+            margin-bottom: 12px;
+            line-height: 1.8;
+        }
+
+        .gentle-card li:last-child,
+        .summary-list li:last-child { margin-bottom: 0; }
+
+        .gentle-card li::before,
+        .summary-list li::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: var(--accent-main);
+            font-size: 0.82rem;
+        }
+
+        .gentle-card li { color: var(--text-primary); font-size: 0.94rem; }
+        .summary-list li { color: var(--text-primary); font-size: 0.94rem; }
+
+        .observation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin: 28px 0;
+        }
+
+        .observation-item {
+            background-color: var(--bg-secondary);
+            padding: 24px;
+        }
+
+        .observation-title {
+            font-size: 1rem;
+            color: var(--text-primary);
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .observation-desc {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.78;
+        }
+
+        .summary-card {
+            background-color: rgba(241, 232, 200, 0.38);
+            border-color: var(--accent-light);
+            padding: 32px 32px;
+            margin: 56px 0 48px;
+        }
+
+        .summary-title {
+            font-size: 1.12rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 18px;
+            letter-spacing: 0.08em;
+        }
+
+        .closing-text {
+            text-align: center;
+            font-size: 1.02rem;
+            color: var(--text-secondary);
+            line-height: 2.05;
+            margin: 56px auto;
+            max-width: 540px;
+            letter-spacing: 0.035em;
+        }
+
+        .related-section {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 58px 24px 28px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .related-title {
+            text-align: center;
+            font-size: 1.28rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+
+        .related-intro {
+            text-align: center;
+            max-width: 560px;
+            margin: 0 auto 28px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.85;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .related-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .related-card:hover,
+        .related-card:focus-visible {
+            background-color: var(--accent-light);
+            border-color: var(--accent-main);
+            transform: translateY(-5px);
+            outline: none;
+        }
+
+        .related-label {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--accent-dark);
+            letter-spacing: 0.08em;
+            line-height: 1.55;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .related-card h3 {
+            font-size: 1.04rem;
+            font-weight: 500;
+            line-height: 1.65;
+            letter-spacing: 0.04em;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .related-card p {
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            line-height: 1.78;
+            letter-spacing: 0.02em;
+        }
+
+        .read-more {
+            display: inline-block;
+            align-self: flex-start;
+            font-size: 0.78rem;
+            color: var(--accent-dark);
+            border-bottom: 1px solid var(--accent-main);
+            letter-spacing: 0.1em;
+            padding-bottom: 2px;
+            margin-top: 18px;
+        }
+
+        .article-nav {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 36px 24px 64px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+
+        .text-link {
+            display: inline-block;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            border-bottom: 1px solid var(--text-secondary);
+            padding-bottom: 3px;
+        }
+
+        .text-link:hover { color: var(--accent-dark); border-color: var(--accent-main); }
+
+        @media (max-width: 820px) {
+            body { letter-spacing: 0.025em; }
+            .navbar { padding: 24px 0; }
+            .nav-wrapper { align-items: flex-start; }
+            .nav-links { gap: 16px; font-size: 0.78rem; flex-wrap: wrap; justify-content: flex-end; }
+            .article-hero { padding: 64px 24px 42px; }
+            .article-title { font-size: 1.75rem; letter-spacing: 0.04em; }
+            .qa-section { padding: 32px 0; }
+            .qa-grid, .related-grid, .observation-grid { grid-template-columns: 1fr; }
+            .qa-card, .related-card { min-height: auto; }
+            .qa-text { min-height: auto; }
+            .article-content { padding-top: 46px; }
+            .section-heading { margin-top: 44px; }
+            .article-section { margin-bottom: 38px; }
+        }
+    .article-title, .hero-intro { text-wrap: balance; }
+.closing-group { margin: 56px auto; }
+.closing-group .closing-text { margin: 0 auto 24px; max-width: 620px; }
+.closing-group .closing-text:last-child { margin-bottom: 0; }
+a:focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 4px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://behappyhealthy0411-prog.github.io/BEHEALTH/wound_moist_healing.html#article",
+  "headline": "傷口到底要保持乾燥，還是濕潤？",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://behappyhealthy0411-prog.github.io/BEHEALTH/wound_moist_healing.html"
+  },
+  "url": "https://behappyhealthy0411-prog.github.io/BEHEALTH/wound_moist_healing.html",
+  "inLanguage": "zh-Hant-TW",
+  "author": {
+    "@type": "Person",
+    "@id": "https://behappyhealthy0411-prog.github.io/BEHEALTH/about_doctor.html#doctor",
+    "name": "徐醫師",
+    "url": "https://behappyhealthy0411-prog.github.io/BEHEALTH/about_doctor.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "集馨診所",
+    "url": "https://behappyhealthy0411-prog.github.io/BEHEALTH/"
+  },
+  "description": "傷口需要適當的濕潤環境，但不是越濕越好。了解滲液、水分平衡、周圍皮膚與敷料選擇。"
+}
+</script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <span class="logo-main">集馨診所</span>
+                <span class="logo-sub">WOUND CARE</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-item">首頁</a>
+                <a href="wound_care.html#education" class="nav-item active">傷口照護</a>
+                <a href="index.html#booking" class="nav-item">預約看診</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="article-hero">
+        <span class="hero-tag">WOUND CARE</span>
+        <span class="hero-category">傷口照護 · 換藥與敷料選擇</span>
+        <h1 class="article-title">傷口到底要保持乾燥，還是濕潤？</h1>
+        <p class="hero-intro">傷口需要適當的濕潤環境，但不是越濕越好。了解滲液、水分平衡、周圍皮膚與敷料選擇。</p>
+    </header>
+
+    <section class="qa-section">
+        <div class="qa-container">
+            <div class="qa-header">
+                <span class="qa-title">這篇文章會帶你看懂</span>
+                <div class="qa-divider"></div>
+            </div>
+            <div class="qa-grid">
+                <div class="qa-card">
+                    <span class="qa-num">Q 1</span>
+                    <p class="qa-text">傷口一定要乾燥結痂嗎？</p>
+                </div>
+                <div class="qa-card">
+                    <span class="qa-num">Q 2</span>
+                    <p class="qa-text">傷口有滲液，是不是不好？</p>
+                </div>
+                <div class="qa-card">
+                    <span class="qa-num">Q 3</span>
+                    <p class="qa-text">怎麼兼顧傷口與周圍皮膚？</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <article class="article-content"><section class="article-section"><p class="article-p">在診間照顧傷口時，我經常聽到兩種不同的說法。</p><p class="article-p">「醫師，傷口是不是要讓它乾一點，結痂才會好？」<br>「可是我聽說傷口要保持濕潤，所以我一直都有貼人工皮。」</p><p class="article-p">有時候，病人很認真地照顧傷口，也記得定期更換人工皮。但回診拆開敷料時，卻發現傷口周圍原本正常的皮膚變得白白的、皺皺的，甚至開始破皮。</p><p class="article-p">明明傷口需要濕潤的環境，為什麼反而讓周圍皮膚受傷了呢？</p><p class="article-p"><strong>比起單純討論乾燥還是濕潤，我們更需要了解現在的傷口需要什麼樣的癒合環境。</strong></p></section><section class="article-section"><h2 class="section-heading">為什麼傷口不一定要乾燥結痂？</h2><p class="article-p">結痂是身體自然保護傷口的一種方式，但不代表所有傷口都需要乾燥結痂才能癒合。</p><p class="article-p">對於適合濕潤照護的開放性傷口，過度乾燥可能阻礙新生皮膚細胞移動。若敷料與傷口黏得太緊，換藥時也可能造成疼痛、出血或傷害修復中的組織。</p><p class="article-p">適當的濕潤環境有助於皮膚細胞移動與組織修復，合適的敷料也能保護傷口、減少摩擦。</p><p class="article-p">不過，某些特殊傷口，例如血液循環不良合併乾燥焦痂，需要先由醫師評估，不宜自行加濕或清除焦痂。</p></section><section class="article-section"><h2 class="section-heading">傷口有滲液，不一定是壞事</h2><p class="article-p">傷口滲液是癒合過程中可能出現的正常現象。適量滲液可以提供濕潤環境，也含有參與修復的物質。</p><p class="article-p">但如果滲液過多，超過敷料的吸收能力，就可能傷害周圍皮膚。部分慢性傷口的滲液也可能不利於組織修復。</p><p class="article-p">除了滲液量，我們也會觀察顏色、氣味、性質是否改變，以及敷料能否妥善處理滲液。</p><p class="article-p"><strong>不一定要讓傷口完全沒有滲液，而是要讓滲液得到適當的管理。</strong></p></section><section class="article-section"><h2 class="section-heading">傷口需要濕潤，為什麼周圍皮膚卻變白了？</h2><p class="article-p">就像手指長時間泡在水裡會變白、起皺，傷口周圍的皮膚長時間接觸過多水分，也可能出現皮膚浸潤（maceration），變得脆弱甚至破損。</p><p class="article-p">照顧傷口時，我們需要同時兼顧兩件事：讓傷口維持適當的濕潤環境，以及保護周圍正常皮膚，避免長時間接觸過多滲液。</p><p class="article-p"><strong>濕潤不代表越濕越好，重點是水分平衡。</strong></p></section><section class="article-section"><h2 class="section-heading">同一個傷口，為什麼可能需要不同的敷料？</h2><p class="article-p">傷口的組織、大小、滲液與周圍皮膚會隨時間改變。有些傷口需要補充水分，有些則需要加強吸收多餘的滲液。</p><p class="article-p">每次換藥時，我們會重新觀察傷口大小、深度、組織、滲液、周圍皮膚、疼痛與感染警訊，再依變化調整敷料及換藥頻率。</p><p class="article-p">人工皮只是眾多敷料中的一種。並不是每個傷口都需要特殊敷料，也不是同一種敷料就適合從受傷一路使用到完全癒合。</p></section><section class="article-section"><h2 class="section-heading">在家照顧傷口，可以先觀察什麼？</h2><p class="article-p">不一定需要自行拆開敷料檢查，但可以留意敷料是否滲漏、鬆脫或進水，周圍皮膚是否發白或破損，以及疼痛、紅腫或分泌物是否增加。</p><p class="article-p">出現這些變化時，可以提早回診，不必等到原訂換藥時間。若紅腫快速擴散、合併發燒畏寒或明顯全身不適，應直接前往急診。</p></section><section class="summary-card"><h2 class="summary-title">重點整理</h2><ul class="summary-list"><li>傷口不一定需要乾燥結痂才能癒合。</li><li>適量滲液可能有助於修復，但過多水分可能傷害周圍皮膚。</li><li>依傷口變化調整敷料與換藥頻率。</li></ul></section><div class="closing-group"><p class="closing-text">傷口照護不是追求越乾或越濕，而是提供適合當下的癒合環境。</p><p class="closing-text"><strong>每一次換藥，也是一次重新評估傷口的機會。</strong></p></div><section class="article-section"><h2 class="section-heading">參考資料</h2><p class="article-p">Winter GD. Formation of the scab and the rate of epithelization of superficial wounds in the skin of the young domestic pig. Nature. 1962;193:293–294. <a href="https://doi.org/10.1038/193293a0">原始研究</a>。</p></section></article>
+
+    <!-- 作者資訊：單篇試行，確認版面後再決定是否套用其他文章 -->
+    <section class="doctor-byline" aria-label="文章作者" style="max-width:920px;margin:32px auto 48px;padding:24px 26px;border:1px solid #E2DCD5;border-radius:12px;background:#FFFFFF;color:#2D2B29;font-family:'Noto Sans TC','PingFang TC',sans-serif;line-height:1.8;">
+      <p style="font-size:12px;letter-spacing:.08em;color:#8C7D70;margin:0 0 7px;">本文作者</p>
+      <p style="font-size:16px;font-weight:600;margin:0 0 4px;">集馨診所 徐醫師</p>
+      
+      <p style="font-size:14px;margin:0 0 10px;">從症狀與生活線索出發，陪你理解身體的變化。</p>
+      <a href="about_doctor.html" style="display:inline-block;font-size:13px;color:#74613A;text-decoration:underline;text-underline-offset:4px;">認識徐醫師 →</a>
+    </section>
+
+    <section class="related-section"><h2 class="related-title">延伸閱讀</h2><div class="related-grid"><a href="wound_care.html" class="related-card"><div><span class="related-label">集馨診所｜看診服務</span><h3>傷口照護</h3><p>了解傷口評估、敷料選擇及癒合追蹤。</p></div><span class="read-more">了解更多 →</span></a></div></section>
+
+    <nav class="article-nav">
+        <a href="wound_care.html#education" class="text-link">← 回到傷口照護</a>
+        <a href="index.html#booking" class="text-link">了解看診與預約</a>
+    </nav>
+<script defer src="booking-tracking.js"></script>
+</body>
+</html>
